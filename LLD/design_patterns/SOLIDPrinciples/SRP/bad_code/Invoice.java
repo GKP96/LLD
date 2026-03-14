@@ -1,0 +1,23 @@
+package LLD.design_patterns.SOLIDPrinciples.SRP.bad_code;
+
+
+public class Invoice {
+    private double amount;
+
+    public Invoice(double amount){
+        this.amount = amount;
+    }
+
+    //Additional Functionality
+    public void generateInvoice(){
+        System.out.println("Invoice generated & printed for amount " +amount);
+    }
+
+    public void saveToDatabase(){
+        System.out.println("Saving invoice to Database ");
+    }
+
+    public void sendEmailNotification(){
+        System.out.println("Sending email notification for invoice ");
+    }
+}
